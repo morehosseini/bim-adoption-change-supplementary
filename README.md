@@ -8,7 +8,7 @@
   <img alt="Interview data: Excluded" src="https://img.shields.io/badge/Interview%20Data-Excluded-555555?style=flat-square" />
 </p>
 
-Supplementary materials for the manuscript **"A kaleidoscope of change: Context and resistance in Building Information Modelling (BIM) adoption"** by Mahmuda Chowdhury, M. Reza Hosseini, Igor Martek, David J. Edwards and Sarah Shuchi. The manuscript is in preparation.
+Supplementary materials for the manuscript **"A kaleidoscope of change: Context and resistance in Building Information Modelling (BIM) adoption"** by Mahmuda Chowdhury, M. Reza Hosseini, Igor Martek, David J. Edwards, Sarah Shuchi and Abdolmajid Erfani. The manuscript is in preparation.
 
 > [!NOTE]
 > **Scope & ethics:** This repository contains **only** the pre-interview instrument (interview questions and pre-circulated lists of changes and influencing factors). It holds **no interview transcripts, participant extracts, coded passages or participant-level tables**.
@@ -57,9 +57,10 @@ The diagram below summarises the four change areas and the twenty influencing fa
 | Igor Martek | Co-author |
 | David J. Edwards | Co-author |
 | Sarah Shuchi | Co-author |
+| Abdolmajid Erfani | Co-author |
 
 ## Citation
 
 If referencing the interview instrument while the manuscript is in preparation, please cite:
 
-> Chowdhury, M., Hosseini, M. R., Martek, I., Edwards, D. J., & Shuchi, S. (in preparation). *A kaleidoscope of change: Context and resistance in Building Information Modelling (BIM) adoption* [Supplementary materials]. GitHub. https://github.com/morehosseini/bim-adoption-change-supplementary
+> Chowdhury, M., Hosseini, M. R., Martek, I., Edwards, D. J., Shuchi, S., & Erfani, A. (in preparation). *A kaleidoscope of change: Context and resistance in Building Information Modelling (BIM) adoption* [Supplementary materials]. GitHub. https://github.com/morehosseini/bim-adoption-change-supplementary
