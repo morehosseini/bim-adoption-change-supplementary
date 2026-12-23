@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+type: dataset
+title: "Kaleidoscope of Change: Context and Resistance in Building Information Modelling (BIM) Adoption: Supplementary materials"
+authors:
+  - {family-names: Chowdhury, given-names: Mahmuda, orcid: "https://orcid.org/0000-0002-8361-0888"}
+  - {family-names: Hosseini, given-names: M. Reza, orcid: "https://orcid.org/0000-0001-8675-736X"}
+  - {family-names: Martek, given-names: Igor, orcid: "https://orcid.org/0000-0001-6573-1291"}
+  - {family-names: Edwards, given-names: David J., orcid: "https://orcid.org/0000-0001-9727-6000"}
+  - {family-names: Shuchi, given-names: Sarah, orcid: "https://orcid.org/0000-0002-9647-0634"}
+  - {family-names: Erfani, given-names: Abdolmajid, orcid: "https://orcid.org/0000-0002-4703-1248"}
+date-released: 2026-12-24
+repository-code: "https://github.com/morehosseini/bim-adoption-change-supplementary"
